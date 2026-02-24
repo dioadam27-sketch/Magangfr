@@ -1,0 +1,7 @@
+{
+  "name": "Direktorat Pendidikan - Presensi Magang AI",
+  "description": "Aplikasi presensi cerdas untuk mahasiswa magang menggunakan verifikasi wajah dan analisis AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
